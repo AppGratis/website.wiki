@@ -53,4 +53,4 @@ ___
 
 Once you're done, you can head into the "Export" tab and integrate the resulting JSON into the native SDKs once they're setup.  
 
-Next: How to use the unlock SDK ([iOS](https://github.com/AppGratis/unlock-ios/wiki/Using-the-SDK) | [Android](https://github.com/AppGratis/unlock-android/wiki/Using-the-SDK))
+Next: How to use the unlock SDK ([iOS](https://github.com/AppGratis/unlock-ios/wiki) | [Android](https://github.com/AppGratis/unlock-android/wiki))
