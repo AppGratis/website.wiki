@@ -32,3 +32,17 @@ Repeating offer configuration
 |---|---|
 |Start Hour|Hour at which the offer will start. Use 0 for midnight. _Required_|
 |End Hour|Hour at which the offer will end. Use 24 to make the offer last until midnight. _Required_|
+
+### Resources
+
+|Name|Description|
+|---|---|
+|Name|Resource name. This is what your SDK will use to redeem the right resource. _Required_|
+|Quantity|Resource quantity to unlock. _Required_|
+
+### Features
+
+|Name|Description|
+|---|---|
+|Name|Resource name. This is what your SDK will use to redeem the right feature. _Required_|
+|Time to live|Time that the feature should remain unlocked. Tick the box to specify one in minutes, otherwise the feature will be unlocked forever. _Required_|
