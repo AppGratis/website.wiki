@@ -3,11 +3,12 @@ The [unlock configuration generator](https://appgratis.github.io/#/generator) is
 Once you open it, you'll be presented with your offer list. If this is your first time using the website, it will be empty.
 Any changes you make to that list will be remembered even if you close the tab.
 
-TODO: 1.png
+![Offer creation page](https://github.com/AppGratis/website/blob/master/documentation_images/creating_the_offers/1.png?raw=true)
 
-Press "New Offer" to begin. You'll be taken to a form allowing you to create your unlock offer.
+Press "New Offer" to begin. You'll be taken to a form allowing you to create your unlock offer.  
+
 Here's a short description of the fields to begin with:  
-:   
+
 ### Offer description
 
 |Name|Description|
