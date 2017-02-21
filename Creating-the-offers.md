@@ -51,4 +51,6 @@ Repeating offer configuration
 
 ___  
 
-Once you're done, you can head into the "Export" tab and integrate the resulting JSON into the native SDKs
+Once you're done, you can head into the "Export" tab and integrate the resulting JSON into the native SDKs once they're setup.  
+
+Next: How to use the unlock library ([iOS]() | [Android]())
