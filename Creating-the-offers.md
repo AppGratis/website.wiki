@@ -46,4 +46,9 @@ Repeating offer configuration
 |Name|Description|
 |---|---|
 |Name|Resource name. This is what your SDK will use to redeem the right feature. _Required_|
-|Time to live|Time that the feature should remain unlocked. Tick the box to specify one in minutes, otherwise the feature will be unlocked forever. _Required_|
+|Time to live|Time that the feature should remain unlocked. Tick the box to specify one in minutes, otherwise the feature will be unlocked forever. _Required_| 
+
+
+___  
+
+Once you're done, you can integrate this file into the native SDKs
