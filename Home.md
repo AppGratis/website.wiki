@@ -1,4 +1,4 @@
-Welcome to the AppGratis Opensource repository wiki.
+Welcome to the AppGratis open-source repository wiki.
 
 Here you'll find documentation about various projects.
 
