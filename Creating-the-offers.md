@@ -51,4 +51,4 @@ Repeating offer configuration
 
 ___  
 
-Once you're done, you can integrate this file into the native SDKs
+Once you're done, you can head into the "Export" tab and integrate the resulting JSON into the native SDKs
