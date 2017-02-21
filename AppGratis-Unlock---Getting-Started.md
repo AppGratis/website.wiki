@@ -11,4 +11,4 @@ Let's get going! There are three steps to getting Unlock up and running:
 * Setting up the [iOS](https://github.com/AppGratis/unlock-ios) or [Android](https://github.com/AppGratis/unlock-android) SDK
 * Loading the offer JSON into the SDK
 
-[Next: Creating the offers](https://github.com/AppGratis/website/wiki/Creating-the-offers)
+[Next: Creating the offers](https://github.com/AppGratis/website/wiki/AppGratis-Unlock---Creating-the-offers)
